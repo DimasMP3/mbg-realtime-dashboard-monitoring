@@ -1,15 +1,20 @@
 {
   "name": "mbg-monitoring",
-  "version": "1.0.50",
+  "version": "1.0.0",
+  "description": "MBG Monitoring Dashboard - Makan Bergizi Gratis Real-time Statistics",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "bun run --watch src/index.ts"
+    "dev": "bun run --watch src/index.ts",
+    "dev:client": "cd client && bun run dev",
+    "start": "bun run src/index.ts",
+    "build:client": "cd client && bun run build"
   },
   "dependencies": {
-    "elysia": "latest"
+    "@elysiajs/cors": "^1.4.1",
+    "elysia": "latest",
+    "ofetch": "^1.5.1"
   },
   "devDependencies": {
     "bun-types": "latest"
   },
-  "module": "src/index.js"
+  "module": "src/index.ts"
 }
